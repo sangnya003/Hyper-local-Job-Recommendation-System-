@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RozgarRahi - Register</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f7f9fc;
+            margin: 0;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        label {
+            display: block;
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .register-btn {
+            background-color: #3498db;
+            color: white;
+        }
+
+        .login-btn {
+            background-color: #2ecc71;
+            color: white;
+        }
+
+        .back-btn {
+            background-color: #e74c3c;
+            color: white;
+        }
+
+        .success {
+            color: green;
+            text-align: center;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body background="static/back1.jpg">
+    <div class="container">
+        <h1>RozgarRahi</h1>
+        <h2>Worker Registration</h2>
+
+
+        <form method="POST" action="\reg">
+            <label for="name">Worker Name:</label>
+            <input type="text" name="name" required>
+
+            <label for="age">Age:</label>
+            <input type="number" name="age" required min="16" max="80">
+
+            <label for="phone_no">Phone Number:</label>
+            <input type="tel" name="phone_no" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+
+            <label for="gender">Gender (comma-separated):</label>
+            <input type="text" name="gender" required>
+
+            <label for="experience">Work Experience (in years):</label>
+            <input type="number" name="experience" min="0" max="50" required>
+
+            <label for="current_location">Current Location (City):</label>
+            <input type="text" name="current_location" required>
+
+            <label for="un">Enter Username :</label>
+            <input type="text" name="un" required>
+
+            <label for="pw">Enter Password:</label>
+            <input type="text" name="pw" required>
+
+            <div class="button-group">
+                <button type="submit" class="register-btn">Register</button>
+                <button type="button" class="back-btn" onclick="window.location.href='/'">Back</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

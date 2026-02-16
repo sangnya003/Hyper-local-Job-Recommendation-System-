@@ -1,0 +1,74 @@
+title,skills,location,lat,lon,salary,experience
+Electrician,wiring installation tools safety,Chittapur,17.1235,77.0826,8000,1 years
+Electrician,wiring installation tools safety,Aland,17.5642,76.5686,9000,2 years
+Electrician,wiring installation tools safety,Kalaburagi,17.3297,76.8343,15000,1-2 years
+Electrician,wiring installation tools safety,Sedam,17.1798,77.2836,12000,3-4 years
+Electrician,wiring installation tools safety,Jewargi,17.0137,76.7734,10000,1 years
+Driver,navigation driving maintenance,Aland,17.5642,76.5686,14000,3 year
+Driver,navigation driving maintenance,Chincholi,17.4618,77.4183,14000,5 year
+Driver,navigation driving maintenance,Afzalpur,17.2006,76.3606,14000,1 year
+Driver,navigation driving maintenance,Chittapur,17.1235,77.0826,14000,2 year
+Driver,navigation driving maintenance,Kalaburagi,17.3297,76.8343,14000,4 year
+Plumber,piping fixtures water-repair,Aland,17.5642,76.5686,13000,2 year
+Plumber,piping fixtures water-repair,Chittapur,17.1235,77.0826,13000,6 months
+Plumber,piping fixtures water-repair,Jewargi,17.0137,76.7734,13000,4 year
+Plumber,piping fixtures water-repair,Afzalpur,17.2006,76.3606,13000,1 year
+Plumber,piping fixtures water-repair,Chincholi,17.4618,77.4183,13000,6 months
+Delivery Executive,delivery time-management communication,Jewargi,17.0137,76.7734,12000,Fresher
+Delivery Executive,delivery time-management communication,Sedam,17.1798,77.2836,12000,2 year
+Delivery Executive,delivery time-management communication,Chittapur,17.1235,77.0826,12000,1 year
+Delivery Executive,delivery time-management communication,Chincholi,17.4618,77.4183,12000,2 year
+Delivery Executive,delivery time-management communication,Afzalpur,17.2006,76.3606,12000,Fresher
+Security Guard,surveillance patrolling alertness,Chittapur,17.1235,77.0826,12500,2 year
+Security Guard,surveillance patrolling alertness,Chittapur,17.1235,77.0826,12500,1 year
+Security Guard,surveillance patrolling alertness,Kalaburagi,17.3297,76.8343,12500,1-2 year
+Security Guard,surveillance patrolling alertness,Chincholi,17.4618,77.4183,12500,5 year
+Security Guard,surveillance patrolling alertness,Sedam,17.1798,77.2836,12500,1 year
+Security Guard,surveillance patrolling alertness,Afzalpur,17.2006,76.3606,12500,1 year
+Welder,welding metal-cutting fabrication,Aland,17.5642,76.5686,10000,1-2 years
+Welder,welding metal-cutting fabrication,Jewargi,17.0137,76.7734,13500,3-4 years
+Welder,welding metal-cutting fabrication,Chittapur,17.1235,77.0826,10000,1-2 years
+Welder,welding metal-cutting fabrication,Afzalpur,17.2006,76.3606,8500,1 years
+Welder,welding metal-cutting fabrication,Sedam,17.1798,77.2836,5000,2 years
+Painter,painting surface-prep attention-to-detail,Sedam,17.1798,77.2836,11000,1 year
+Painter,painting surface-prep attention-to-detail,Chittapur,17.1235,77.0826,11000,6 months
+Painter,painting surface-prep attention-to-detail,Jewargi,17.0137,76.7734,11000,6 months
+Painter,painting surface-prep attention-to-detail,Chincholi,17.4618,77.4183,11000,6 months
+Painter,painting surface-prep attention-to-detail,Aland,17.5642,76.5686,11000,6 months
+Tailor,stitching measuring pattern-making,Kalaburagi,17.3297,76.8343,10000,Fresher
+Tailor,stitching measuring pattern-making,Sedam,17.1798,77.2836,10000,Fresher
+Tailor,stitching measuring pattern-making,Chittapur,17.1235,77.0826,10000,Fresher
+Tailor,stitching measuring pattern-making,Chincholi,17.4618,77.4183,10000,Fresher
+Tailor,stitching measuring pattern-making,Jewargi,17.0137,76.7734,10000,Fresher
+Mechanic,engine-repair diagnostics tools,Afzalpur,17.2006,76.3606,13500,1-2 years
+Mechanic,engine-repair diagnostics tools,Aland,17.5642,76.5686,13500,1-2 years
+Mechanic,engine-repair diagnostics tools,Kalaburagi,17.3297,76.8343,13500,1-2 years
+Mechanic,engine-repair diagnostics tools,Sedam,17.1798,77.2836,13500,1-2 years
+Mechanic,engine-repair diagnostics tools,Jewargi,17.0137,76.7734,13500,1-2 years
+Mason,bricklaying cement plastering,Kalaburagi,17.3297,76.8343,12000,2 year
+Mason,bricklaying cement plastering,Chittapur,17.1235,77.0826,12000,3 year
+Mason,bricklaying cement plastering,Sedam,17.1798,77.2836,12000,1 year
+Mason,bricklaying cement plastering,Jewargi,17.0137,76.7734,12000,1-2 year
+Mason,bricklaying cement plastering,Afzalpur,17.2006,76.3606,12000,1 year
+Electrician,wiring installation electrical troubleshooting safety compliance tools,Jewargi,17.0137,76.7734,10000,1 years
+Tailor,stitching measuring pattern-making fabric selection alteration techniques,Kalaburagi,17.3297,76.8343,10000,Fresher
+Tailor,stitching measuring pattern-making fabric selection alteration techniques,Sedam,17.1798,77.2836,10000,Fresher
+Tailor,stitching measuring pattern-making fabric selection alteration techniques,Chittapur,17.1235,77.0826,10000,Fresher
+Tailor,stitching measuring pattern-making fabric selection alteration techniques,Chincholi,17.4618,77.4183,10000,Fresher
+Tailor,stitching measuring pattern-making fabric selection alteration techniques,Jewargi,17.0137,76.7734,10000,Fresher
+Painter,painting surface prep color matching spray painting,Jewargi,17.0137,76.7734,9000,6 months
+Painter,painting surface prep color matching spray painting,Aland,17.5642,76.5686,9000,6 months
+Painter,painting surface prep color matching spray painting,Chincholi,17.4618,77.4183,9000,6 months
+Gardener,plant care landscaping irrigation pruning pest control,Yadgir,16.7600,77.1400,9000,1 year
+Gardener,plant care landscaping irrigation pruning pest control,Hungund,16.2700,76.3500,9000,1 year
+Housekeeper,cleaning organization laundry basic maintenance,Kalaburagi,17.3297,76.8343,8500,6 months
+Housekeeper,cleaning organization laundry basic maintenance,Chittapur,17.1235,77.0826,8500,6 months
+Helper,construction site labor material handling safety,Afzalpur,17.2006,76.3606,8000,1 year
+Helper,construction site labor material handling safety,Sedam,17.1798,77.2836,8000,1 year
+Cook,food preparation hygiene kitchen safety inventory,Kalaburagi,17.3297,76.8343,9500,1 year
+Cook,food preparation hygiene kitchen safety inventory,Jewargi,17.0137,76.7734,9500,1 year
+Security Guard,surveillance patrolling alertness conflict management,Chincholi,17.4618,77.4183,9000,1 year
+Security Guard,surveillance patrolling alertness conflict management,Yadgir,16.7600,77.1400,9000,1 year
+Delivery Executive,delivery time management communication route optimization,Chittapur,17.1235,77.0826,9500,Fresher
+Delivery Executive,delivery time management communication route optimization,Aland,17.5642,76.5686,9500,Fresher
+Electrician,electrical systems testing circuit analysis blueprint reading,Kalaburagi,17.3297,76.8343,15000,1-2 years
